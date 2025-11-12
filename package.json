@@ -1,0 +1,13 @@
+{
+    "name": "my-js-project",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "test:vitest": "vitest",
+        "test:vitest:coverage": "vitest --coverage",
+        "test:jest": "echo \"If you want to run Jest with ESM, add Jest config or use CommonJS.\" && exit 0"
+    },
+    "devDependencies": {
+        "vitest": "^1.6.1"
+    }
+}
